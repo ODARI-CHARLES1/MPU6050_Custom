@@ -20,7 +20,4 @@ namespace MPU6050_REG{
 
 
 }
-
-
-
 #endif
