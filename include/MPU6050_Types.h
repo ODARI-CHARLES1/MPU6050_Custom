@@ -3,11 +3,11 @@
     
 #include <stdint.h>
 
-struct Vector3{
+typedef struct Vector3{
     float x;
     float y;
     float z;
-};
+}Vector3;
 
 struct MPU6050_Data{
     Vector3 acceleration;
